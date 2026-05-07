@@ -19,30 +19,50 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <span className="pill">
-          <ZapIcon size={12} /> Effective June 1, 2026
-        </span>
-        <Heading as="h1">
-          GitHub Copilot is moving to usage-based billing.
-        </Heading>
-        <Text as="p" className="lead">
-          Premium request units are being replaced by{' '}
-          <strong>GitHub AI Credits</strong>. Every prompt is metered against the
-          model&rsquo;s per-token rate &mdash; <code>1 credit = $0.01</code>. This
-          tool helps you understand the change and estimate what your team will
-          actually spend.
-        </Text>
-        <div className="cta-row">
-          <Link to="/calculator" style={{ textDecoration: 'none' }}>
-            <Button variant="primary" size="large" leadingVisual={MeterIcon}>
-              Estimate your team cost
-            </Button>
-          </Link>
-          <Link to="/plans" style={{ textDecoration: 'none' }}>
-            <Button size="large" leadingVisual={CreditCardIcon}>
-              Compare plans
-            </Button>
-          </Link>
+        <div className="hero-mascots" aria-hidden="true">
+          <span className="hero-glow" />
+          <span className="star star-1" />
+          <span className="star star-2" />
+          <span className="star star-3" />
+          <span className="star star-4" />
+          <span className="star star-5" />
+          <span className="star star-6" />
+          <span className="mascot mascot-mona" title="Mona the Octocat">
+            <MonaSvg />
+          </span>
+          <span className="mascot mascot-copilot" title="Copilot">
+            <CopilotSvg />
+          </span>
+          <span className="mascot mascot-ducky" title="Ducky">
+            <DuckySvg />
+          </span>
+        </div>
+        <div className="hero-content">
+          <span className="pill">
+            <ZapIcon size={12} /> Effective June 1, 2026
+          </span>
+          <Heading as="h1">
+            GitHub Copilot is moving to usage-based billing.
+          </Heading>
+          <Text as="p" className="lead">
+            Premium request units are being replaced by{' '}
+            <strong>GitHub AI Credits</strong>. Every prompt is metered against
+            the model&rsquo;s per-token rate &mdash;{' '}
+            <code>1 credit = $0.01</code>. This tool helps you understand the
+            change and estimate what your team will actually spend.
+          </Text>
+          <div className="cta-row">
+            <Link to="/calculator" style={{ textDecoration: 'none' }}>
+              <Button variant="primary" size="large" leadingVisual={MeterIcon}>
+                Estimate your team cost
+              </Button>
+            </Link>
+            <Link to="/plans" style={{ textDecoration: 'none' }}>
+              <Button size="large" leadingVisual={CreditCardIcon}>
+                Compare plans
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -170,5 +190,77 @@ export default function Home() {
         </div>
       </section>
     </>
+  );
+}
+
+function MonaSvg() {
+  return (
+    <svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="mona-body" cx="50%" cy="40%" r="65%">
+          <stop offset="0%" stopColor="#3fb950" />
+          <stop offset="100%" stopColor="#1a7f37" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="32" cy="34" rx="22" ry="20" fill="url(#mona-body)" />
+      <path d="M14 44c-4 4-8 4-10 2 0-4 4-8 8-8z" fill="#1a7f37" />
+      <path d="M50 44c4 4 8 4 10 2 0-4-4-8-8-8z" fill="#1a7f37" />
+      <path d="M16 50c-2 4-2 7 1 8 3 0 5-3 5-6z" fill="#1a7f37" />
+      <path d="M28 52c-1 4 0 8 3 8 3 0 4-4 3-8z" fill="#1a7f37" />
+      <path d="M40 52c-1 4 0 8 3 8 3 0 4-4 3-8z" fill="#1a7f37" />
+      <path d="M48 50c2 4 2 7-1 8-3 0-5-3-5-6z" fill="#1a7f37" />
+      <circle cx="24" cy="30" r="5" fill="#ffffff" />
+      <circle cx="40" cy="30" r="5" fill="#ffffff" />
+      <circle cx="25" cy="31" r="2.4" fill="#0d1117" />
+      <circle cx="41" cy="31" r="2.4" fill="#0d1117" />
+      <circle cx="25.7" cy="30.4" r="0.8" fill="#ffffff" />
+      <circle cx="41.7" cy="30.4" r="0.8" fill="#ffffff" />
+      <path d="M27 40 q5 4 10 0" stroke="#0d1117" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function CopilotSvg() {
+  return (
+    <svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="copilot-body" cx="50%" cy="40%" r="65%">
+          <stop offset="0%" stopColor="#bc8cff" />
+          <stop offset="100%" stopColor="#8250df" />
+        </radialGradient>
+      </defs>
+      <path
+        d="M16 22 q0-10 16-10 q16 0 16 10 v18 q0 8-16 8 q-16 0-16-8z"
+        fill="url(#copilot-body)"
+      />
+      <rect x="20" y="26" width="24" height="10" rx="5" fill="#0d1117" />
+      <circle cx="26" cy="31" r="2" fill="#ffffff" />
+      <circle cx="38" cy="31" r="2" fill="#ffffff" />
+      <path d="M20 22 l-4-6 m28 6 l4-6" stroke="#8250df" strokeWidth="2.5" strokeLinecap="round" />
+      <circle cx="16" cy="16" r="2" fill="#bc8cff" />
+      <circle cx="48" cy="16" r="2" fill="#bc8cff" />
+      <path d="M28 42 q4 2 8 0" stroke="#0d1117" strokeWidth="1.4" fill="none" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function DuckySvg() {
+  return (
+    <svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="ducky-body" cx="50%" cy="40%" r="70%">
+          <stop offset="0%" stopColor="#ffe066" />
+          <stop offset="100%" stopColor="#f5b700" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="30" cy="42" rx="20" ry="14" fill="url(#ducky-body)" />
+      <circle cx="42" cy="26" r="13" fill="url(#ducky-body)" />
+      <path d="M50 26 q8-1 10 2 q-2 4-9 4 z" fill="#ff8c42" />
+      <circle cx="44" cy="24" r="2.2" fill="#0d1117" />
+      <circle cx="44.6" cy="23.4" r="0.7" fill="#ffffff" />
+      <path d="M16 44 q-6 2-8 6 q6 0 10-3 z" fill="#f5b700" />
+      <path d="M22 54 q-2 4 1 5 q3 0 4-3 z" fill="#ff8c42" />
+      <path d="M34 54 q-2 4 1 5 q3 0 4-3 z" fill="#ff8c42" />
+    </svg>
   );
 }

@@ -98,7 +98,7 @@ export default function AppLayout({ children }: Props) {
           <Link to="/calculator">Estimator</Link>
           {' · '}
           <a
-            href="https://github.com/sameerankalgi/octerse"
+            href="https://github.com/heisenberg-alt/octerse"
             target="_blank"
             rel="noopener noreferrer"
           >

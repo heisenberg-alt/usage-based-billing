@@ -1,8 +1,8 @@
 import { Heading } from '@primer/react';
 import { RocketIcon } from '@primer/octicons-react';
 
-const OCTERSE_REPO_URL = 'https://github.com/sameerankalgi/octerse';
-const OCTERSE_INSTALL = 'curl -fsSL https://raw.githubusercontent.com/sameerankalgi/octerse/main/install.sh | bash';
+const OCTERSE_REPO_URL = 'https://github.com/heisenberg-alt/octerse';
+const OCTERSE_INSTALL = 'curl -fsSL https://raw.githubusercontent.com/heisenberg-alt/octerse/main/install.sh | bash';
 
 const TIPS = [
   {

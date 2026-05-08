@@ -347,6 +347,18 @@ export default function Calculator() {
               </div>
             </div>
 
+            {overByPct && (
+              <div className="octerse-hint" role="note">
+                <strong>Cut this overage.</strong> Teams using{' '}
+                <a href="/usage-based-billing/#/tips#octerse">
+                  Octerse
+                </a>{' '}
+                trim ~65% of output tokens by making Copilot answer code-first.
+                Stack it with right-sized models and prompt discipline for
+                ~70% lower spend.
+              </div>
+            )}
+
             <div className="toolbar" style={{ marginTop: 16 }}>
               <Button
                 className="share-btn"

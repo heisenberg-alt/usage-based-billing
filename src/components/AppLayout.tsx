@@ -93,6 +93,18 @@ export default function AppLayout({ children }: Props) {
           </a>
           .
         </div>
+        <div className="app-footer-tools">
+          Tools:{' '}
+          <Link to="/calculator">Estimator</Link>
+          {' · '}
+          <a
+            href="https://github.com/sameerankalgi/octerse"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Octerse → cut credit usage
+          </a>
+        </div>
       </footer>
     </div>
   );

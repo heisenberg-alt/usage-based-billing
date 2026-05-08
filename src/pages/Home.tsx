@@ -43,6 +43,11 @@ export default function Home() {
               Compare plans
             </Button>
           </Link>
+          <Link to="/tips#octerse" style={{ textDecoration: 'none' }}>
+            <Button size="large" leadingVisual={RocketIcon}>
+              Cut your credit usage
+            </Button>
+          </Link>
         </div>
       </section>
 

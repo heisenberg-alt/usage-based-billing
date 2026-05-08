@@ -1,4 +1,8 @@
 import { Heading } from '@primer/react';
+import { RocketIcon } from '@primer/octicons-react';
+
+const OCTERSE_REPO_URL = 'https://github.com/sameerankalgi/octerse';
+const OCTERSE_INSTALL = 'curl -fsSL https://raw.githubusercontent.com/sameerankalgi/octerse/main/install.sh | bash';
 
 const TIPS = [
   {
@@ -54,6 +58,46 @@ export default function Tips() {
         and <em>how much context</em> you send. These patterns keep your team
         productive while keeping spend predictable.
       </p>
+
+      <article className="octerse-callout" id="octerse">
+        <div className="octerse-callout-header">
+          <span className="octerse-mark" aria-hidden="true">
+            <RocketIcon size={16} />
+          </span>
+          <div>
+            <h3>Install the Octerse accelerator</h3>
+            <p>
+              A one-line installer that drops a tightly-scoped
+              {' '}<code>.github/copilot-instructions.md</code>, VS&nbsp;Code Copilot
+              Chat settings, and a <code>gh</code> CLI extension into any repo.
+              Copilot starts answering code-first, no preamble&mdash;the same
+              accuracy with roughly 65% fewer output tokens. Stack it with the
+              prompt-discipline and right-sized-model habits below.
+            </p>
+          </div>
+        </div>
+        <div className="octerse-install">
+          <code>{OCTERSE_INSTALL}</code>
+        </div>
+        <div className="octerse-actions">
+          <a
+            href={OCTERSE_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="octerse-link"
+          >
+            View on GitHub
+          </a>
+          <a
+            href={`${OCTERSE_REPO_URL}/blob/main/docs/playbook.md`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="octerse-link octerse-link-secondary"
+          >
+            Read the five-lever playbook
+          </a>
+        </div>
+      </article>
 
       {TIPS.map((tip) => (
         <article className="tip" key={tip.title}>

@@ -811,3 +811,159 @@ select.input {
   background-repeat: no-repeat;
   padding-right: 28px;
 }
+
+/* ---------- Octerse callout (Tips page) ---------- */
+.octerse-callout {
+  position: relative;
+  border: 1px solid var(--borderColor-default);
+  border-left: 4px solid #8250df;
+  background:
+    linear-gradient(135deg, rgba(130, 80, 223, 0.08), transparent 60%),
+    var(--bgColor-default);
+  border-radius: 0 10px 10px 0;
+  padding: 18px 20px 16px;
+  margin: 0 0 24px;
+  scroll-margin-top: 80px;
+}
+
+[data-theme='dark'] .octerse-callout {
+  background:
+    linear-gradient(135deg, rgba(188, 140, 255, 0.12), transparent 60%),
+    var(--bgColor-default);
+}
+
+.octerse-callout-header {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.octerse-mark {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #8250df, #3fb950);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.octerse-callout h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: var(--fgColor-default);
+}
+
+.octerse-callout p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--fgColor-muted);
+}
+
+.octerse-callout code {
+  background: var(--bgColor-muted);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 12.5px;
+}
+
+.octerse-install {
+  background: var(--bgColor-muted);
+  border: 1px solid var(--borderColor-default);
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+}
+
+.octerse-install code {
+  background: transparent;
+  padding: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  color: var(--fgColor-default);
+  white-space: nowrap;
+}
+
+.octerse-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.octerse-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #8250df;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: background-color 120ms ease;
+}
+
+.octerse-link:hover {
+  background: #6e40c9;
+  text-decoration: none;
+}
+
+.octerse-link-secondary {
+  background: transparent;
+  color: var(--fgColor-default);
+  border-color: var(--borderColor-default);
+}
+
+.octerse-link-secondary:hover {
+  background: var(--bgColor-muted);
+}
+
+/* ---------- Octerse hint inside Calculator results ---------- */
+.octerse-hint {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: rgba(130, 80, 223, 0.08);
+  border: 1px solid rgba(130, 80, 223, 0.25);
+  border-left: 3px solid #8250df;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--fgColor-default);
+}
+
+[data-theme='dark'] .octerse-hint {
+  background: rgba(188, 140, 255, 0.1);
+  border-color: rgba(188, 140, 255, 0.3);
+}
+
+.octerse-hint a {
+  color: #8250df;
+  font-weight: 600;
+}
+
+[data-theme='dark'] .octerse-hint a {
+  color: #bc8cff;
+}
+
+/* ---------- Footer tools row ---------- */
+.app-footer-tools {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--fgColor-muted);
+}
+
+.app-footer-tools a {
+  color: var(--fgColor-muted);
+}
+
+.app-footer-tools a:hover {
+  color: var(--fgColor-default);
+}

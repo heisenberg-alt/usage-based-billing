@@ -1,4 +1,3 @@
-import { lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Button,
@@ -16,44 +15,34 @@ import {
   ZapIcon,
 } from '@primer/octicons-react';
 
-const HeroMascots = lazy(() => import('../components/HeroMascots'));
-
 export default function Home() {
   return (
     <>
       <section className="hero">
-        <div className="hero-stage" aria-hidden="true">
-          <span className="hero-glow" />
-          <Suspense fallback={null}>
-            <HeroMascots />
-          </Suspense>
-        </div>
-        <div className="hero-content">
-          <span className="pill">
-            <ZapIcon size={12} /> Effective June 1, 2026
-          </span>
-          <Heading as="h1">
-            GitHub Copilot is moving to usage-based billing.
-          </Heading>
-          <Text as="p" className="lead">
-            Premium request units are being replaced by{' '}
-            <strong>GitHub AI Credits</strong>. Every prompt is metered against
-            the model&rsquo;s per-token rate &mdash;{' '}
-            <code>1 credit = $0.01</code>. This tool helps you understand the
-            change and estimate what your team will actually spend.
-          </Text>
-          <div className="cta-row">
-            <Link to="/calculator" style={{ textDecoration: 'none' }}>
-              <Button variant="primary" size="large" leadingVisual={MeterIcon}>
-                Estimate your team cost
-              </Button>
-            </Link>
-            <Link to="/plans" style={{ textDecoration: 'none' }}>
-              <Button size="large" leadingVisual={CreditCardIcon}>
-                Compare plans
-              </Button>
-            </Link>
-          </div>
+        <span className="pill">
+          <ZapIcon size={12} /> Effective June 1, 2026
+        </span>
+        <Heading as="h1">
+          GitHub Copilot is moving to usage-based billing.
+        </Heading>
+        <Text as="p" className="lead">
+          Premium request units are being replaced by{' '}
+          <strong>GitHub AI Credits</strong>. Every prompt is metered against the
+          model&rsquo;s per-token rate &mdash; <code>1 credit = $0.01</code>. This
+          tool helps you understand the change and estimate what your team will
+          actually spend.
+        </Text>
+        <div className="cta-row">
+          <Link to="/calculator" style={{ textDecoration: 'none' }}>
+            <Button variant="primary" size="large" leadingVisual={MeterIcon}>
+              Estimate your team cost
+            </Button>
+          </Link>
+          <Link to="/plans" style={{ textDecoration: 'none' }}>
+            <Button size="large" leadingVisual={CreditCardIcon}>
+              Compare plans
+            </Button>
+          </Link>
         </div>
       </section>
 
